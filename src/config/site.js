@@ -37,7 +37,7 @@ export const siteConfig = {
 
   // Resume configuration
   resume: {
-    filePath: "/resume.pdf",
+    filePath: "/Sadiq%20Resume.pdf",
     fileName: "Muhammad_Sadiq_Resume.pdf",
   },
 };
