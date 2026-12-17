@@ -261,7 +261,7 @@ export default function Contact() {
                     name="subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    placeholder="e.g. Junior MERN Developer Role / Inquiry"
+                    placeholder="e.g. Full Stack Developer Role / Inquiry"
                     className={`w-full px-4 py-2.5 rounded-xl bg-slate-900 border text-sm text-white placeholder-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors ${
                       errors.subject ? "border-red-500/80 bg-red-950/10" : "border-slate-800 focus:border-blue-500"
                     }`}

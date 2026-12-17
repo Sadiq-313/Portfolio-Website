@@ -55,7 +55,7 @@ export default function Resume() {
                   Official Resume Document
                 </h3>
                 <p className="text-sm text-slate-400 leading-relaxed">
-                  Download the latest PDF version of Muhammad sadiq's resume for offline review, recruitment records, or printing.
+                  Download the latest PDF version of Muhammad Sadiq's resume for offline review, recruitment records, or printing.
                 </p>
               </div>
 
@@ -126,7 +126,7 @@ export default function Resume() {
                   Professional Summary
                 </h5>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Junior MERN Stack Developer skilled in JavaScript, React, Tailwind CSS, Express.js, Node.js, and MongoDB. 
+                  Full Stack Developer skilled in JavaScript, React, Tailwind CSS, Express.js, Node.js, and MongoDB. 
                   Enthusiastic about architecting clean web applications, building RESTful endpoints, and continuous skill refinement.
                 </p>
               </div>

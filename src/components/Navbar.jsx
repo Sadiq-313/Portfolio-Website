@@ -81,7 +81,7 @@ export default function Navbar() {
             href="#hero"
             onClick={(e) => handleNavClick(e, "#hero")}
             className="flex items-center gap-2 group whitespace-nowrap shrink-0"
-            aria-label="Muhammad sadiq Homepage"
+            aria-label="Muhammad Sadiq Homepage"
           >
             <div className="w-8 h-8 rounded-lg bg-blue-600/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-sm group-hover:border-blue-500/40 transition-colors">
               S
@@ -178,7 +178,7 @@ export default function Navbar() {
               onClick={(e) => handleNavClick(e, "#contact")}
               className="w-full flex items-center justify-center gap-2 py-3 px-4 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 rounded-lg shadow-sm"
             >
-              <span>Contact Muhammad sadiq</span>
+              <span>Contact Muhammad Sadiq</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <div className="text-center text-xs text-slate-500">

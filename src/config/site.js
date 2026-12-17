@@ -6,8 +6,8 @@
  */
 
 export const siteConfig = {
-  name: "Sadiq Ali",
-  title: "MERN Stack Developer",
+  name: "Muhammad Sadiq",
+  title: "Full Stack Developer",
   shortBio: "Passionate full-stack developer specializing in MongoDB, Express.js, React, and Node.js. Dedicated to building clean, responsive user interfaces and robust RESTful APIs.",
   
   // Status indicator in Hero section
@@ -38,6 +38,6 @@ export const siteConfig = {
   // Resume configuration
   resume: {
     filePath: "/resume.pdf",
-    fileName: "Sadiq_Ali_MERN_Resume.pdf",
+    fileName: "Muhammad_Sadiq_Resume.pdf",
   },
 };
