@@ -153,7 +153,7 @@ export default function Contact() {
                       <Github className="w-4 h-4 text-slate-400 group-hover:text-white" />
                       <span>GitHub</span>
                     </span>
-                    <span className="text-xs text-slate-500 font-mono">@muhammadsadiq-mern</span>
+                    <span className="text-xs text-slate-500 font-mono">@Sadiq-313</span>
                   </a>
 
                   <a

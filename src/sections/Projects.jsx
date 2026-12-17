@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import SectionHeading from "../components/SectionHeading.jsx";
 import ProjectCard from "../components/ProjectCard.jsx";
 import { projects, filterOptions } from "../data/projects.js";
-import { Info } from "lucide-react";
 
 export default function Projects() {
   const [selectedFilter, setSelectedFilter] = useState("All Projects");
@@ -10,7 +9,7 @@ export default function Projects() {
   // Filter projects by matching technology tag or category
   const filteredProjects = projects.filter((project) => {
     if (selectedFilter === "All Projects") return true;
-    if (selectedFilter === "Full Stack") return project.category === "Full Stack";
+    if (selectedFilter === "Full Stack" || selectedFilter === "Web3") return project.category === selectedFilter;
     return project.technologies.includes(selectedFilter);
   });
 
@@ -21,18 +20,8 @@ export default function Projects() {
         <SectionHeading
           badge="Featured Work"
           title="Featured Projects"
-          subtitle="Explore concept projects demonstrating full-stack MERN architecture, responsive UI components, and clean RESTful API integration."
+          subtitle="Real projects from my GitHub — full-stack MERN platforms, Web3 smart contracts, and frontend applications."
         />
-
-        {/* Dummy Content Notice */}
-        <div className="mb-8 p-4 rounded-xl bg-blue-950/30 border border-blue-900/40 flex items-start sm:items-center gap-3 text-xs text-blue-200">
-          <Info className="w-4 h-4 text-blue-400 shrink-0 mt-0.5 sm:mt-0" />
-          <div className="flex-1 leading-relaxed">
-            <span className="font-semibold text-blue-300">Notice on Sample Projects:</span>{" "}
-            These are conceptual prototype projects featuring dummy data to showcase full-stack UI patterns. 
-            All links are placeholders that can be replaced in <code className="bg-blue-900/40 text-blue-200 px-1 py-0.5 rounded font-mono">src/data/projects.js</code>.
-          </div>
-        </div>
 
         {/* Filter Controls (Segmented Tabs with interactive button state) */}
         <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 scrollbar-none">

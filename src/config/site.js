@@ -19,7 +19,7 @@ export const siteConfig = {
 
   // Social and profile links (Replace with your actual URLs)
   social: {
-    github: "https://github.com/muhammadsadiq-mern",
+    github: "https://github.com/Sadiq-313",
     linkedin: "https://linkedin.com/in/muhammadsadiq-dev",
     email: "muhammadsadiq41294@gmail.com",
   },

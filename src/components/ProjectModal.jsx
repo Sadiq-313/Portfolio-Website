@@ -128,7 +128,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
         {/* Footer actions */}
         <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 border-t border-slate-800 bg-[#090b10]">
           <div className="text-xs text-slate-500">
-            ID #{project.id} · Concept Preview
+            ID #{project.id}
           </div>
           <div className="flex items-center gap-3">
             <a
@@ -140,6 +140,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
               <Github className="w-4 h-4" />
               <span>GitHub Repo</span>
             </a>
+            {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
@@ -149,6 +150,7 @@ export default function ProjectModal({ project, isOpen, onClose }) {
               <ExternalLink className="w-4 h-4" />
               <span>Live Demo</span>
             </a>
+            )}
           </div>
         </div>
       </div>

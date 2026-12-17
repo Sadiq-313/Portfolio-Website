@@ -107,6 +107,7 @@ export default function ProjectCard({ project }) {
                 >
                   <Github className="w-4 h-4" />
                 </a>
+                {project.liveUrl && (
                 <a
                   href={project.liveUrl}
                   target="_blank"
@@ -118,6 +119,7 @@ export default function ProjectCard({ project }) {
                   <span>Demo</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
+                )}
               </div>
             </div>
           </div>
