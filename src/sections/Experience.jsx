@@ -58,9 +58,7 @@ export default function Experience() {
               ))}
             </div>
 
-            <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800/60 text-xs text-slate-400">
-              💡 <span className="font-semibold text-slate-300">Tip for customization:</span> You can edit or add your university, college, degrees, or certifications in <code className="text-blue-300 font-mono">src/data/experience.js</code>.
-            </div>
+          </div>
           </div>
 
           {/* Right Column: Practical Development Milestones */}

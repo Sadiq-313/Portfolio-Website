@@ -9,11 +9,11 @@ export const educationHistory = [
   {
     id: "edu-1",
     type: "Education",
-    degree: "Degree / Diploma in Computer Science or Related Field",
-    institution: "Your University / College Name (Editable)",
-    period: "Ongoing / Completed",
+    degree: "BS in Data Science",
+    institution: "Federal Urdu University of Arts, Science & Technology",
+    period: "2025 - 2028",
     description: "Focus on computational fundamentals, algorithms, data structures, and software engineering principles.",
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     id: "edu-2",

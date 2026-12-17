@@ -79,7 +79,7 @@ export default function About() {
               <dl className="grid grid-cols-2 gap-4 text-xs sm:text-sm">
                 <div>
                   <dt className="text-slate-500">Primary Focus</dt>
-                  <dd className="font-semibold text-white mt-0.5">MERN Stack (JS)</dd>
+                  <dd className="font-semibold text-white mt-0.5">Full Stack</dd>
                 </div>
                 <div>
                   <dt className="text-slate-500">Language</dt>
@@ -87,7 +87,7 @@ export default function About() {
                 </div>
                 <div>
                   <dt className="text-slate-500">Role Preference</dt>
-                  <dd className="font-semibold text-white mt-0.5">Frontend / Full-Stack</dd>
+                  <dd className="font-semibold text-white mt-0.5">Backend / Full Stack</dd>
                 </div>
                 <div>
                   <dt className="text-slate-500">Availability</dt>
