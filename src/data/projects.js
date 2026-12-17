@@ -3,10 +3,20 @@
  * Order matters: featured projects first.
  */
 
-import ecommerceImg from "../assets/images/ecommerce_mockup_1793042061380.jpg";
-import dashboardImg from "../assets/images/user_dashboard_mockup_1793042061133.jpg";
-import donationImg from "../assets/images/donation_tracker_mockup_1793042062543.jpg";
-import portfolioImg from "../assets/images/portfolio_preview_mockup_1793042061785.jpg";
+import multivendorImg from "../assets/images/projects/multivendor.svg";
+import saylaniImg from "../assets/images/projects/saylani.svg";
+import multisigImg from "../assets/images/projects/multisig.svg";
+import signatureImg from "../assets/images/projects/signature.svg";
+import solidityImg from "../assets/images/projects/solidity.svg";
+import fullstackImg from "../assets/images/projects/fullstack.svg";
+import dashboardImg from "../assets/images/projects/dashboard.svg";
+import bankingImg from "../assets/images/projects/banking.svg";
+import groceryImg from "../assets/images/projects/grocery.svg";
+import forkifyImg from "../assets/images/projects/forkify.svg";
+import cardsImg from "../assets/images/projects/cards.svg";
+import guessImg from "../assets/images/projects/guess.svg";
+import tictactoeImg from "../assets/images/projects/tictactoe.svg";
+import portfolioImg from "../assets/images/projects/portfolio.svg";
 
 export const projects = [
   {
@@ -20,7 +30,7 @@ export const projects = [
     featured: true,
     githubUrl: "https://github.com/Sadiq-313/Sadiq-MultiVendor-Store",
     liveUrl: "https://sadiq-multi-vendor-store.vercel.app/",
-    image: ecommerceImg,
+    image: multivendorImg,
     highlights: [
       "Multi-vendor stores with seller product management",
       "Product catalog, cart and order flow",
@@ -39,7 +49,7 @@ export const projects = [
     featured: true,
     githubUrl: "https://github.com/Sadiq-313/saylani-job-bank",
     liveUrl: "https://saylanijobbank.com",
-    image: dashboardImg,
+    image: saylaniImg,
     highlights: [
       "Live production platform at saylanijobbank.com",
       "AI auto-matching: eligibility gate + PostGIS radius search",
@@ -58,7 +68,7 @@ export const projects = [
     featured: true,
     githubUrl: "https://github.com/Sadiq-313/MultiSign-Wallet",
     liveUrl: "https://sepolia.etherscan.io/address/0xa66B4b9aacB62c347b85e6C1dD1c4dE7637e0E0F",
-    image: donationImg,
+    image: multisigImg,
     highlights: [
       "2-of-3 owner approval with EIP-712 signatures",
       "17/17 Foundry tests passing",
@@ -76,7 +86,7 @@ export const projects = [
     category: "Web3",
     featured: true,
     githubUrl: "https://github.com/Sadiq-313/web3-dual-signature-verification-studio",
-    image: portfolioImg,
+    image: signatureImg,
     highlights: [
       "EIP-191 personal_sign and EIP-712 typed data side by side",
       "Signature recovery and verification in the browser",
@@ -93,7 +103,7 @@ export const projects = [
     category: "Web3",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/SOLIDITY-PROJECT",
-    image: donationImg,
+    image: solidityImg,
     highlights: [
       "ERC-20 and ERC-721 tokens with OpenZeppelin",
       "UUPS upgradeable proxies and escrow",
@@ -111,7 +121,7 @@ export const projects = [
     category: "Full Stack",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Full-stack-Project",
-    image: dashboardImg,
+    image: fullstackImg,
     highlights: [
       "REST API with Express and MongoDB",
       "React frontend consuming live API data"
@@ -143,7 +153,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Banking-system",
-    image: donationImg,
+    image: bankingImg,
     highlights: [
       "Account balance and transaction handling",
       "DOM-driven interface updates"
@@ -159,7 +169,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Grocery-Application",
-    image: ecommerceImg,
+    image: groceryImg,
     highlights: [
       "Product catalog with cart state",
       "Order management flow"
@@ -175,7 +185,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Forkify",
-    image: ecommerceImg,
+    image: forkifyImg,
     highlights: [
       "Responsive menu layout",
       "Clean CSS design practice"
@@ -191,7 +201,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Dynamic-Cards-Project",
-    image: portfolioImg,
+    image: cardsImg,
     highlights: [
       "Data-driven React components",
       "Responsive card grid"
@@ -207,7 +217,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Guess-My-Number",
-    image: portfolioImg,
+    image: guessImg,
     highlights: [
       "Game state, score and high-score logic",
       "Instant feedback UI"
@@ -223,7 +233,7 @@ export const projects = [
     category: "Frontend",
     featured: false,
     githubUrl: "https://github.com/Sadiq-313/Tic-Tac-Toe-Game",
-    image: portfolioImg,
+    image: tictactoeImg,
     highlights: [
       "Win/draw detection logic",
       "Turn-based gameplay"

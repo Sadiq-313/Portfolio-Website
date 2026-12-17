@@ -5,6 +5,7 @@ import { projects, filterOptions } from "../data/projects.js";
 
 export default function Projects() {
   const [selectedFilter, setSelectedFilter] = useState("All Projects");
+  const [showAll, setShowAll] = useState(false);
 
   // Filter projects by matching technology tag or category
   const filteredProjects = projects.filter((project) => {
@@ -31,7 +32,7 @@ export default function Projects() {
               <button
                 key={filter}
                 type="button"
-                onClick={() => setSelectedFilter(filter)}
+                onClick={() => { setSelectedFilter(filter); setShowAll(false); }}
                 className={`px-4 py-2 text-xs font-semibold rounded-lg whitespace-nowrap shrink-0 transition-all ${
                   isActive
                     ? "bg-blue-600 text-white shadow-md shadow-blue-500/20"
@@ -46,10 +47,23 @@ export default function Projects() {
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {filteredProjects.map((project) => (
+          {(showAll ? filteredProjects : filteredProjects.slice(0, 2)).map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
+
+        {/* See More / See Less */}
+        {filteredProjects.length > 2 && (
+          <div className="text-center mt-10">
+            <button
+              type="button"
+              onClick={() => setShowAll(!showAll)}
+              className="px-6 py-3 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 rounded-xl transition-colors shadow-lg shadow-blue-500/20"
+            >
+              {showAll ? "See Less" : `See More Projects (${filteredProjects.length - 2} more)`}
+            </button>
+          </div>
+        )}
 
         {/* Empty state if filter doesn't match */}
         {filteredProjects.length === 0 && (
