@@ -57,8 +57,6 @@ export default function Experience() {
                 </div>
               ))}
             </div>
-
-          </div>
           </div>
 
           {/* Right Column: Practical Development Milestones */}
