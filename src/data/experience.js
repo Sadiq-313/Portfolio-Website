@@ -9,7 +9,7 @@ export const educationHistory = [
   {
     id: "edu-1",
     type: "Education",
-    degree: "BS in Data Science",
+    degree: "Bachelor in Computer Science",
     institution: "Federal Urdu University of Arts, Science & Technology",
     period: "2025 - 2028",
     description: "Focus on computational fundamentals, algorithms, data structures, and software engineering principles.",
